@@ -1,0 +1,6 @@
+vdolar = float(input("Introduce el valor del dollar\n"))
+pconvertir = float(input("Cuantos pesos vas a convertir\n"))
+
+ndolares = pconvertir / vdolar
+
+print(f"{pconvertir} pesos son {ndolares} dollares")

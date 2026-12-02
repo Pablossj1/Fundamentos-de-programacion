@@ -1,0 +1,11 @@
+Lbarda = 5
+Abarda = 2
+Areabarda = Lbarda * Abarda
+
+Aladrillo = float(input("introduce la altura del ladrillo\n"))
+Lladrillo = float(input("introduce longitud del ladrillo\n"))
+Ajuntav = float(input("introduce la ancho de la junta vertical\n"))
+Anjuntah = float(input("introduce la altura de la junta horizontal\n"))
+
+NL = Areabarda / ((Aladrillo + Anjuntah) * (Lladrillo + Ajuntav))
+print(f"el numero de ladrillos obtenido {NL}")

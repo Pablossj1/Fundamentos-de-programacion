@@ -1,0 +1,14 @@
+X = float(input("Longitud del muro (X): "))
+Y = float(input("Altura del muro (Y): "))
+N = float(input("Cantidad de castillos (N): "))
+P = float(input("Longitud del castillo (P): "))
+AL = float(input("Altura del ladrillo (AL): "))
+LL = float(input("Longitud del ladrillo (LL): "))
+JH = float(input("Junta horizontal (JH): "))
+JV = float(input("Junta vertical (JV): "))
+
+area_neta = (X * Y) - (N * P * Y)
+area_ladrillo = (AL + JH) * (LL + JV)
+total_ladrillos = area_neta / area_ladrillo
+
+print(f"El total de ladrillos necesarios es: {total_ladrillos}")

@@ -1,0 +1,6 @@
+tiempo = float(input("Introduce el tiempo del recorrido en horas\n"))
+velocidad = float(input("Introduce la velocidad promedio km / h\n"))
+
+distancia = velocidad * tiempo
+
+print(f"la distancia recorrida fue {distancia} km")

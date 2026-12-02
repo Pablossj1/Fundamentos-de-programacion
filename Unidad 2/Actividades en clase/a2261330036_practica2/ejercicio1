@@ -1,0 +1,10 @@
+ciclo = 0
+divisor = int(input("introduce el valor de divisor\n"))
+dividendo = int(input("indroduce el valor del dividendo\n"))
+residuo = dividendo
+
+while residuo >= divisor:
+    residuo = residuo - divisor
+    ciclo = ciclo + 1
+
+print(f"el cociente {ciclo} residuo {residuo}")

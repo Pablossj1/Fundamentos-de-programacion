@@ -1,0 +1,10 @@
+X = float(input("Longitud (X): "))
+Y = float(input("Ancho (Y): "))
+N = float(input("Espesor (N): "))
+
+volumen = X * Y * N
+
+print(f"Cemento: {volumen * 350} kg")
+print(f"Arena: {volumen * 0.55} m3")
+print(f"Grava: {volumen * 0.84} m3")
+print(f"Agua: {volumen * 180} litros")

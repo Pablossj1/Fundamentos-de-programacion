@@ -1,0 +1,10 @@
+numero1 = int(input("Introduce el primer numero\n"))
+numero2 = int(input("Introduce el segundo numero\n"))
+
+if numero1 == numero2:
+    print(f"los numeros {numero1} , {numero2} son iguales")
+else:
+    if numero1 > numero2:
+        print(f"{numero1} es el mayor de los dos")
+    else:
+        print(f"{numero2} es el mayor de los dos")
