@@ -1,0 +1,21 @@
+def calcular_cubo():
+    print("--- CÁLCULO DE PROPIEDADES DE UN HEXAEDRO O CUBO ---")
+    try:
+        lado = float(input("Ingrese la longitud del lado del cubo: "))
+        
+        ab = lado ** 2
+        al = 4 * (lado ** 2)
+        at = 6 * (lado ** 2)
+        v = lado ** 3
+        
+        print("\n----------------------------------------")
+        print(f"Área de la base (AB): {ab:.2f}")
+        print(f"Área lateral (AL): {al:.2f}")
+        print(f"Área total (AT): {at:.2f}")
+        print(f"Volumen (V): {v:.2f}")
+        
+    except ValueError:
+        print("Por favor, ingrese un valor numérico válido.")
+
+if __name__ == "__main__":
+    calcular_cubo()

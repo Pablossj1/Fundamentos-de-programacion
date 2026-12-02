@@ -1,0 +1,32 @@
+import math
+
+def calcular_perimetro_triangulo():
+    print("--- CÁLCULO DEL PERÍMETRO DE UN TRIÁNGULO ---")
+    try:
+        x1 = float(input("Ingrese X1 del punto P1: "))
+        y1 = float(input("Ingrese Y1 del punto P1: "))
+        
+        x2 = float(input("Ingrese X2 del punto P2: "))
+        y2 = float(input("Ingrese Y2 del punto P2: "))
+        
+        x3 = float(input("Ingrese X3 del punto P3: "))
+        y3 = float(input("Ingrese Y3 del punto P3: "))
+        
+        # Distancia entre P1 y P2, P2 y P3, P3 y P1
+        lado1 = math.sqrt((x1 - x2)**2 + (y1 - y2)**2)
+        lado2 = math.sqrt((x2 - x3)**2 + (y2 - y3)**2)
+        lado3 = math.sqrt((x3 - x1)**2 + (y3 - y1)**2)
+        
+        perimetro = lado1 + lado2 + lado3
+        
+        print("\n----------------------------------------")
+        print(f"Lado 1: {lado1:.2f}")
+        print(f"Lado 2: {lado2:.2f}")
+        print(f"Lado 3: {lado3:.2f}")
+        print(f"El perímetro del triángulo es: {perimetro:.2f}")
+        
+    except ValueError:
+        print("Por favor, ingrese coordenadas numéricas válidas.")
+
+if __name__ == "__main__":
+    calcular_perimetro_triangulo()

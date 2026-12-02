@@ -1,0 +1,15 @@
+def calcular_segundos():
+    print("--- CONVERSOR DE DÍAS A SEGUNDOS ---")
+    try:
+        dias = float(input("Ingrese el número de días: "))
+        
+        segundos = dias * 24 * 60 * 60  # o dias * 86400
+        
+        print("\n----------------------------------------")
+        print(f"{dias} día(s) equivalen a {segundos:,.0f} segundos.")
+        
+    except ValueError:
+        print("Por favor, ingrese un valor numérico válido.")
+
+if __name__ == "__main__":
+    calcular_segundos()

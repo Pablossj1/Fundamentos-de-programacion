@@ -1,0 +1,23 @@
+def calcular_superficie_triangulo():
+    print("--- CÁLCULO DE LA SUPERFICIE DE UN TRIÁNGULO ---")
+    try:
+        x1 = float(input("Ingrese X1 del punto P1: "))
+        y1 = float(input("Ingrese Y1 del punto P1: "))
+        
+        x2 = float(input("Ingrese X2 del punto P2: "))
+        y2 = float(input("Ingrese Y2 del punto P2: "))
+        
+        x3 = float(input("Ingrese X3 del punto P3: "))
+        y3 = float(input("Ingrese Y3 del punto P3: "))
+        
+        # Aplicación de la fórmula con valor absoluto (abs)
+        area = 0.5 * abs(x1 * (y2 - y3) + x2 * (y3 - y1) + x3 * (y1 - y2))
+        
+        print("\n----------------------------------------")
+        print(f"La superficie (área) del triángulo es: {area:.2f}")
+        
+    except ValueError:
+        print("Por favor, ingrese coordenadas numéricas válidas.")
+
+if __name__ == "__main__":
+    calcular_superficie_triangulo()

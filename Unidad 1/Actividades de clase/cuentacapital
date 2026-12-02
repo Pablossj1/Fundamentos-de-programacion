@@ -1,0 +1,18 @@
+def calcular_monto_capital():
+    print("--- CÁLCULO DE MONTO TOTAL CON INTERÉS ---")
+    try:
+        capital = float(input("Ingrese la cantidad de capital inicial: "))
+        tasa = float(input("Ingrese la tasa de interés vigente (ej. 5 para 5%): "))
+        
+        interes = capital * (tasa / 100)
+        total = capital + interes
+        
+        print("\n----------------------------------------")
+        print(f"Interés ganado: ${interes:.2f}")
+        print(f"Monto total acumulado: ${total:.2f}")
+        
+    except ValueError:
+        print("Por favor, ingrese valores numéricos válidos.")
+
+if __name__ == "__main__":
+    calcular_monto_capital()

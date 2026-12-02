@@ -1,0 +1,17 @@
+def calcular_inversion():
+    print("--- CÁLCULO DE INTERÉS BANCARIO (1 MES) ---")
+    try:
+        capital = float(input("Ingrese la cantidad de capital a invertir: "))
+        
+        # Cálculo del interés (2% mensual)
+        ganancia = capital * 0.02
+        total = capital + ganancia
+        
+        print(f"\nDinero ganado por intereses: ${ganancia:.2f}")
+        print(f"Monto total después de un mes: ${total:.2f}")
+        
+    except ValueError:
+        print("Por favor, ingrese un valor numérico válido.")
+
+if __name__ == "__main__":
+    calcular_inversion()

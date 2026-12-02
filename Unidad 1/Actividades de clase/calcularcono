@@ -1,0 +1,25 @@
+import math
+
+def calcular_cono():
+    print("--- CÁLCULO DE PROPIEDADES DE UN CONO ---")
+    try:
+        radio = float(input("Ingrese el radio del cono: "))
+        generatriz = float(input("Ingrese la generatriz del cono: "))
+        altura = float(input("Ingrese la altura del cono: "))
+        
+        area_base = math.pi * (radio ** 2)
+        area_lateral = math.pi * radio * generatriz
+        area_total = area_base + area_lateral
+        volumen = (area_base * altura) / 3
+        
+        print("\n----------------------------------------")
+        print(f"Área de la base: {area_base:.2f}")
+        print(f"Área lateral: {area_lateral:.2f}")
+        print(f"Área total: {area_total:.2f}")
+        print(f"Volumen del cono: {volumen:.2f}")
+        
+    except ValueError:
+        print("Por favor, ingrese valores numéricos válidos.")
+
+if __name__ == "__main__":
+    calcular_cono()

@@ -1,0 +1,21 @@
+def calcular_prisma_pentagonal():
+    print("--- CÁLCULO DE ÁREAS DE UN PRISMA PENTAGONAL ---")
+    try:
+        per = float(input("Ingrese el perímetro de la base: "))
+        apo = float(input("Ingrese la apotema: "))
+        alt = float(input("Ingrese la altura del prisma: "))
+        
+        ab = (per * apo) / 2
+        al = per * alt
+        at = (2 * ab) + al
+        
+        print("\n----------------------------------------")
+        print(f"Área de la base: {ab:.2f}")
+        print(f"Área lateral: {al:.2f}")
+        print(f"Área total: {at:.2f}")
+        
+    except ValueError:
+        print("Por favor, ingrese valores numéricos válidos.")
+
+if __name__ == "__main__":
+    calcular_prisma_pentagonal()

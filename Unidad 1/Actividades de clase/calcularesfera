@@ -1,0 +1,16 @@
+import math
+
+def main():
+    # En Python, input() lee la entrada estándar directamente
+    radio = float(input("Introduzca el valor del radio: \n"))
+    
+    # Cálculos basados en las fórmulas del algoritmo
+    area = (4 * math.pi) * (radio * radio)
+    volumen = ((4 * math.pi) * ((radio * radio) * radio)) / 3
+    
+    # Salida de resultados
+    print(f"El resultado del área de la esfera es: {area}")
+    print(f"El resultado del Volumen de la esfera es: {volumen}")
+
+if __name__ == "__main__":
+    main()

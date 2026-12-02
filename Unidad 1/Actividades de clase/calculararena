@@ -1,0 +1,17 @@
+def calcular_arena():
+    print("--- CÁLCULO DE ARENA PARA REVOQUE ---")
+    try:
+        largo = float(input("Ingrese el largo de la pared (en metros): "))
+        alto = float(input("Ingrese el alto de la pared (en metros): "))
+        
+        area = largo * alto
+        arena_total = area * 0.5
+        
+        print(f"\nÁrea total de la pared: {area:.2f} m²")
+        print(f"Cantidad de arena necesaria: {arena_total:.2f} m³")
+        
+    except ValueError:
+        print("Por favor, ingrese valores numéricos válidos.")
+
+if __name__ == "__main__":
+    calcular_arena()
